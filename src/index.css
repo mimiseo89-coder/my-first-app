@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=Pretendard:wght@400;500;600;700&display=swap');
+
+:root {
+  --coral-pink: #FF6B6B;
+  --white: #FFFFFF;
+  --light-gray: #F8F9FA;
+  --text-primary: #333333;
+  --text-secondary: #888888;
+  --border-color: #EAEAEA;
+  --bg-color: #F0F2F5; /* slightly darker than light-gray to make cards pop */
+  
+  --app-max-width: 430px; /* iPhone Pro Max width */
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-primary);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  max-width: var(--app-max-width);
+  margin: 0 auto;
+  background-color: var(--white);
+  min-height: 100vh;
+  position: relative;
+  box-shadow: 0 0 20px rgba(0,0,0,0.05); /* Mobile container shadow on desktop */
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+  background: none;
+}
