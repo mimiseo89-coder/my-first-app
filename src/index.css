@@ -2,14 +2,22 @@
 
 :root {
   --coral-pink: #FF6B6B;
+  --coral-light: #FF8E8E;
+  --coral-soft: rgba(255, 107, 107, 0.1);
   --white: #FFFFFF;
   --light-gray: #F8F9FA;
-  --text-primary: #333333;
-  --text-secondary: #888888;
-  --border-color: #EAEAEA;
-  --bg-color: #F0F2F5; /* slightly darker than light-gray to make cards pop */
+  --text-primary: #2D3436;
+  --text-secondary: #636E72;
+  --border-color: #F1F2F6;
+  --bg-color: #F8F9FA;
   
-  --app-max-width: 430px; /* iPhone Pro Max width */
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.04);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.06);
+  --shadow-lg: 0 10px 25px rgba(0, 0, 0, 0.05);
+  
+  --app-max-width: 430px;
+  --section-spacing: 24px;
+  --transition-base: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 * {
